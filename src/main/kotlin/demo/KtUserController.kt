@@ -32,4 +32,4 @@ class KtUserController(private val dataSource: DataSource) {
         return String(p.inputStream.readAllBytes())
     }
 }
-// e2e: analyser Kotlin on dev
+// e2e: 9 Dec, after analyser #838 and MCP #1432
